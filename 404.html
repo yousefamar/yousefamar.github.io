@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Yousef Amar</title>
+<link rel="canonical" href="https://yousefamar.com/">
+<meta name="robots" content="noindex">
+<script>
+// Old blog posts keep their path (yousefamar.com sends them on); everything else goes to the homepage.
+var p = location.pathname;
+location.replace('https://yousefamar.com' + (/^\/blog\/\d{4}\//.test(p) ? p : /^\/blog/.test(p) ? '/memo/log/' : '/'));
+</script>
+<meta http-equiv="refresh" content="1; url=https://yousefamar.com/">
+</head>
+<body><p>This page has moved to <a href="https://yousefamar.com/">yousefamar.com</a>.</p></body>
+</html>
